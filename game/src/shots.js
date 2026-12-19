@@ -96,7 +96,7 @@ export function stageShot(game, name) {
       z: camp.pos.z - 265,
       heading: Math.atan2(150, 265) - 0.28,
       pitch: -0.05,
-      roll: 0.46,
+      roll: 0.64,
       speed: 50,
       vy: -0.6,
       throttle: 0.54,
@@ -104,25 +104,27 @@ export function stageShot(game, name) {
       view: 'chase',
     });
   } else if (name === 'landing') {
-    // Short final to North Bench: gear down, lights + PAPI in frame.
+    // Short final to North Bench, 180 m out: threshold, PAPI and the stop
+    // box fill the centre of the frame, touchdown imminent.
     game.palette = PALETTES.morning;
     game.run = createRun('landing', terrain);
     game.run.timer = 96;
     const far = terrain.strips.far;
     baseState(game, {
-      x: far.cx + 6,
-      y: far.elev + 42,
-      z: far.southZ - 430,
-      heading: 0.01,
-      pitch: -0.015,
-      roll: 0.04,
-      speed: 35,
-      vy: -2.1,
-      throttle: 0.3,
-      fuel: 64,
+      x: far.cx + 9,
+      y: far.elev + 19,
+      z: far.southZ - 185,
+      heading: 0.05,
+      pitch: -0.045,
+      roll: 0.13,
+      speed: 33,
+      vy: -1.9,
+      throttle: 0.28,
+      fuel: 41,
       gearDown: true,
       view: 'chase',
     });
+    game.state.damage = 14; // an earlier scrape: consequences on the dial
   } else if (name === 'dusk') {
     // Same valley at dusk: cockpit, gate glowing, runway lights burning.
     game.palette = PALETTES.dusk;

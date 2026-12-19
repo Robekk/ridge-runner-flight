@@ -1,7 +1,8 @@
-// missions.js — three different jobs in the same valley, plus free flight.
+// missions.js — four different jobs in the same valley, plus free flight.
 // Ring Run (thread 8 gates against the clock), Ridge Landing (grease it onto
 // the short north bench and stop in the box), Fuel Run (cross the ridge on a
-// partial tank). Each run owns its setup, objective text, scoring, debrief.
+// partial tank), Valley Drop (parachute crates to three riverside camps).
+// Each run owns its setup, objective text, scoring, debrief.
 
 import { clamp, v3, vnorm, vsub, vdot } from './math.js';
 import { valleyCenter, riverX } from './terrain.js';
