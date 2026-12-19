@@ -1,9 +1,15 @@
 # Ridge Runner — alpine flight
 
-A complete flight game in one alpine valley: snow-capped walls, a meandering
-river, two airstrips and a cross-ridge with a flyable pass between them.
-Static files only — open `game/index.html` in a desktop browser, or serve it
-locally with `node serve.ts` and visit http://localhost:8080.
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/Robekk/ridge-runner-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/Robekk/ridge-runner-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+An entry in make.fun's [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200)
+bounty. A complete flight game in one alpine valley: snow-capped walls, a
+meandering river, two airstrips and a cross-ridge with a flyable pass
+between them. Static files only — open `game/index.html` in a desktop
+browser, or serve it locally with `node serve.ts` and visit
+http://localhost:8080.
 
 ## Fly
 
